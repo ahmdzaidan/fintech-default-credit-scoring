@@ -1,6 +1,6 @@
 # Prediksi gagal bayar fintech Indonesia
 
-Capstone AKM ? Kelompok 9
+Capstone AKM Kelompok 9
 
 Seberapa baik empat model klasifikasi mengenali risiko gagal bayar pada layanan P2P lending dan paylater? Analisis ini menggunakan tujuh fitur dari 10.000 debitur. Sebanyak 2.538 debitur (25,38%) masuk kelas gagal bayar. Fitur jumlah hari tunggakan dikeluarkan karena langsung mengungkap label target.
 

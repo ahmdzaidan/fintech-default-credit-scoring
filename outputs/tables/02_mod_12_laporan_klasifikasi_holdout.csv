@@ -1,0 +1,41 @@
+tahap,model,kategori,precision,recall,f1-score,support
+baseline,LR,Non-default,0.932191,0.875335,0.902869,1492.0
+baseline,LR,Default,0.689482,0.812992,0.746161,508.0
+baseline,LR,macro avg,0.810837,0.844164,0.824515,2000.0
+baseline,LR,weighted avg,0.870543,0.859500,0.863065,2000.0
+baseline,LR,accuracy,NaN,NaN,0.859500,2000.0
+baseline,DT,Non-default,0.898204,0.904826,0.901503,1492.0
+baseline,DT,Default,0.714286,0.698819,0.706468,508.0
+baseline,DT,macro avg,0.806245,0.801822,0.803985,2000.0
+baseline,DT,weighted avg,0.851488,0.852500,0.851964,2000.0
+baseline,DT,accuracy,NaN,NaN,0.852500,2000.0
+baseline,RF,Non-default,0.896161,0.954424,0.924375,1492.0
+baseline,RF,Default,0.834550,0.675197,0.746464,508.0
+baseline,RF,macro avg,0.865355,0.814810,0.835419,2000.0
+baseline,RF,weighted avg,0.880512,0.883500,0.879186,2000.0
+baseline,RF,accuracy,NaN,NaN,0.883500,2000.0
+baseline,XGB,Non-default,0.915139,0.903485,0.909275,1492.0
+baseline,XGB,Default,0.726755,0.753937,0.740097,508.0
+baseline,XGB,macro avg,0.820947,0.828711,0.824686,2000.0
+baseline,XGB,weighted avg,0.867290,0.865500,0.866304,2000.0
+baseline,XGB,accuracy,NaN,NaN,0.865500,2000.0
+tuning,LR,Non-default,0.931575,0.876005,0.902936,1492.0
+tuning,LR,Default,0.690117,0.811024,0.745701,508.0
+tuning,LR,macro avg,0.810846,0.843514,0.824319,2000.0
+tuning,LR,weighted avg,0.870245,0.859500,0.862998,2000.0
+tuning,LR,accuracy,NaN,NaN,0.859500,2000.0
+tuning,DT,Non-default,0.941360,0.806971,0.869000,1492.0
+tuning,DT,Default,0.600555,0.852362,0.704638,508.0
+tuning,DT,macro avg,0.770958,0.829666,0.786819,2000.0
+tuning,DT,weighted avg,0.854796,0.818500,0.827252,2000.0
+tuning,DT,accuracy,NaN,NaN,0.818500,2000.0
+tuning,RF,Non-default,0.944056,0.814343,0.874415,1492.0
+tuning,RF,Default,0.611501,0.858268,0.714169,508.0
+tuning,RF,macro avg,0.777778,0.836305,0.794292,2000.0
+tuning,RF,weighted avg,0.859587,0.825500,0.833713,2000.0
+tuning,RF,accuracy,NaN,NaN,0.825500,2000.0
+tuning,XGB,Non-default,0.937316,0.851877,0.892556,1492.0
+tuning,XGB,Default,0.656832,0.832677,0.734375,508.0
+tuning,XGB,macro avg,0.797074,0.842277,0.813466,2000.0
+tuning,XGB,weighted avg,0.866073,0.847000,0.852378,2000.0
+tuning,XGB,accuracy,NaN,NaN,0.847000,2000.0

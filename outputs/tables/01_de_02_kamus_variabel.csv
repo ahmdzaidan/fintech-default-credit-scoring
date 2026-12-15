@@ -1,0 +1,27 @@
+index,kolom,deskripsi,satuan,tipe,alasan,masuk_X
+0,borrower_id,Identitas debitur,kode,str,Identitas untuk audit,False
+1,age,Usia,tahun,int64,Prediktor sesuai sinopsis,True
+2,gender,Jenis kelamin,kategori,str,Di luar tujuh fitur penelitian,False
+3,province,Provinsi,kategori,str,Di luar tujuh fitur penelitian,False
+4,education_level,Pendidikan,kategori,str,Di luar tujuh fitur penelitian,False
+5,employment_status,Status pekerjaan,kategori,str,Prediktor sesuai sinopsis,True
+6,monthly_income_idr,Pendapatan per bulan,Rp/bulan,int64,Prediktor sesuai sinopsis,True
+7,regional_minimum_wage_umr_idr,Upah minimum regional pada data,Rp/bulan,int64,Di luar tujuh fitur penelitian,False
+8,num_active_lending_apps,Jumlah aplikasi pinjaman aktif,aplikasi,int64,Prediktor sesuai sinopsis,True
+9,total_loan_outstanding_idr,Saldo total pinjaman,Rp,int64,Prediktor sesuai sinopsis,True
+10,credit_limit_granted_idr,Limit pinjaman,Rp,int64,Di luar tujuh fitur penelitian,False
+11,loan_tenor_months,Tenor,bulan,int64,Di luar tujuh fitur penelitian,False
+12,daily_interest_rate_pct,Bunga harian,%/hari,float64,Di luar tujuh fitur penelitian,False
+13,primary_loan_purpose,Tujuan utama pinjaman,kategori,str,Prediktor sesuai sinopsis,True
+14,debt_to_income_ratio,Saldo pinjaman dibagi pendapatan bulanan,kali,float64,Prediktor sesuai sinopsis,True
+15,income_to_umr_ratio,Pendapatan relatif terhadap UMR,kali,float64,Di luar tujuh fitur penelitian,False
+16,credit_limit_utilization_ratio,Utilisasi limit,rasio,float64,Di luar tujuh fitur penelitian,False
+17,monthly_installment_estimate_idr,Estimasi cicilan bulanan,Rp/bulan,float64,Di luar tujuh fitur penelitian,False
+18,debt_service_ratio,Rasio layanan utang,rasio,float64,Di luar tujuh fitur penelitian,False
+19,disposable_income_after_debt_idr,Pendapatan setelah pembayaran utang,Rp/bulan,float64,Di luar tujuh fitur penelitian,False
+20,days_past_due,Hari tunggakan,hari,int64,Pembentuk status; kebocoran langsung,False
+21,financial_distress_index,Indeks tekanan keuangan; formula belum terveri...,skor,float64,Anotasi/indeks berisiko memuat hasil,False
+22,twp90_default_status,Status kredit,kategori,str,Sumber label,False
+23,primary_default_root_cause,Anotasi penyebab utama; prosedur belum terveri...,kategori,str,Anotasi/indeks berisiko memuat hasil,False
+24,cot_financial_psychology_rationale,Anotasi penalaran keuangan,teks,str,Anotasi/indeks berisiko memuat hasil,False
+25,confidence_score,Skor keyakinan anotasi; skala belum diaudit,skor,float64,Anotasi/indeks berisiko memuat hasil,False

@@ -1,0 +1,5 @@
+index,model,params,rank_test_AP,mean_test_F1,mean_test_F1_eksplisit,seri,beda
+6,LR,"{'model__C': 17.71884735480682, 'model__l1_rat...",1,0.764752,0.764752,0,0
+10,DT,"{'model__min_samples_leaf': 20, 'model__max_de...",1,0.737899,0.737899,0,0
+29,RF,"{'model__n_estimators': 40, 'model__min_sample...",1,0.745648,0.745648,0,0
+35,XGB,"{'model__colsample_bytree': 0.719885823755426,...",1,0.756033,0.756033,0,0

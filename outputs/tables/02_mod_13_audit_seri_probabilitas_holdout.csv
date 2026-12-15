@@ -1,0 +1,9 @@
+index,Tahap,Model,n,Seri,Label berbeda,F1 predict,F1 eksplisit
+0,baseline,LR,2000,0,0,0.746161,0.746161
+1,baseline,DT,2000,0,0,0.706468,0.706468
+2,baseline,RF,2000,4,4,0.749727,0.746464
+3,baseline,XGB,2000,0,0,0.740097,0.740097
+4,tuning,LR,2000,0,0,0.745701,0.745701
+5,tuning,DT,2000,0,0,0.704638,0.704638
+6,tuning,RF,2000,0,0,0.714169,0.714169
+7,tuning,XGB,2000,0,0,0.734375,0.734375

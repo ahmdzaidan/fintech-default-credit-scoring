@@ -1,50 +1,101 @@
-index,model,metode,level,fitur,nilai,sd
-25,DT,MDI,asal,debt_to_income_ratio,0.637001,NaN
-29,DT,MDI,asal,primary_loan_purpose,0.177099,NaN
-28,DT,MDI,asal,num_active_lending_apps,0.156210,NaN
-30,DT,MDI,asal,total_loan_outstanding_idr,0.010819,NaN
-24,DT,MDI,asal,age,0.009510,NaN
-27,DT,MDI,asal,monthly_income_idr,0.007066,NaN
-26,DT,MDI,asal,employment_status,0.002296,NaN
-35,DT,permutasi,asal,debt_to_income_ratio,0.290956,0.012872
-37,DT,permutasi,asal,primary_loan_purpose,0.240914,0.012919
-33,DT,permutasi,asal,num_active_lending_apps,0.108841,0.009012
-32,DT,permutasi,asal,monthly_income_idr,0.005192,0.002791
-36,DT,permutasi,asal,employment_status,0.000068,0.001717
-34,DT,permutasi,asal,total_loan_outstanding_idr,-0.000169,0.002363
-31,DT,permutasi,asal,age,-0.000609,0.001450
-4,LR,permutasi,asal,debt_to_income_ratio,0.305436,0.016489
-2,LR,permutasi,asal,num_active_lending_apps,0.073956,0.007773
-6,LR,permutasi,asal,primary_loan_purpose,0.067566,0.008508
-5,LR,permutasi,asal,employment_status,0.000695,0.000415
-1,LR,permutasi,asal,monthly_income_idr,0.000076,0.000273
-3,LR,permutasi,asal,total_loan_outstanding_idr,0.000016,0.000566
-0,LR,permutasi,asal,age,-0.000104,0.000297
-56,RF,MDI,asal,debt_to_income_ratio,0.558521,NaN
-59,RF,MDI,asal,num_active_lending_apps,0.238988,NaN
-60,RF,MDI,asal,primary_loan_purpose,0.172278,NaN
-61,RF,MDI,asal,total_loan_outstanding_idr,0.022784,NaN
-58,RF,MDI,asal,monthly_income_idr,0.004774,NaN
-55,RF,MDI,asal,age,0.002156,NaN
-57,RF,MDI,asal,employment_status,0.000499,NaN
-66,RF,permutasi,asal,debt_to_income_ratio,0.231757,0.013777
-68,RF,permutasi,asal,primary_loan_purpose,0.124531,0.012738
-64,RF,permutasi,asal,num_active_lending_apps,0.087739,0.008549
-63,RF,permutasi,asal,monthly_income_idr,0.001605,0.000907
-65,RF,permutasi,asal,total_loan_outstanding_idr,0.001602,0.001823
-67,RF,permutasi,asal,employment_status,0.000116,0.000128
-62,RF,permutasi,asal,age,-0.000506,0.000433
-91,XGB,gain,asal,primary_loan_purpose,0.548809,NaN
-87,XGB,gain,asal,debt_to_income_ratio,0.229886,NaN
-90,XGB,gain,asal,num_active_lending_apps,0.114363,NaN
-92,XGB,gain,asal,total_loan_outstanding_idr,0.083336,NaN
-88,XGB,gain,asal,employment_status,0.011836,NaN
-89,XGB,gain,asal,monthly_income_idr,0.009129,NaN
-86,XGB,gain,asal,age,0.002640,NaN
-97,XGB,permutasi,asal,debt_to_income_ratio,0.213556,0.012888
-95,XGB,permutasi,asal,num_active_lending_apps,0.102105,0.012000
-99,XGB,permutasi,asal,primary_loan_purpose,0.057077,0.009478
-94,XGB,permutasi,asal,monthly_income_idr,0.000276,0.000484
-98,XGB,permutasi,asal,employment_status,0.000100,0.000096
-93,XGB,permutasi,asal,age,0.000049,0.000143
-96,XGB,permutasi,asal,total_loan_outstanding_idr,-0.000325,0.001317
+model,metode,level,fitur,nilai,sd
+DT,MDI,asal,debt_to_income_ratio,0.6370006494032376,
+DT,MDI,asal,primary_loan_purpose,0.17709857600528606,
+DT,MDI,asal,num_active_lending_apps,0.15620986600037706,
+DT,MDI,asal,total_loan_outstanding_idr,0.010819190075060731,
+DT,MDI,asal,age,0.009509661771585352,
+DT,MDI,asal,monthly_income_idr,0.007065651056020537,
+DT,MDI,asal,employment_status,0.0022964056884327,
+DT,MDI,transformasi,angka__debt_to_income_ratio,0.6370006494032376,
+DT,MDI,transformasi,angka__num_active_lending_apps,0.15620986600037706,
+DT,MDI,transformasi,kategori__primary_loan_purpose_Debt Refinancing / Gali Lubang,0.0977240103989847,
+DT,MDI,transformasi,kategori__primary_loan_purpose_Online Gambling / Speculative Trading,0.027812542896248026,
+DT,MDI,transformasi,"kategori__primary_loan_purpose_Lifestyle, Concert & FOMO Travel",0.019838660192417455,
+DT,MDI,transformasi,kategori__primary_loan_purpose_Gadget & Electronics Paylater,0.019225723841488622,
+DT,MDI,transformasi,kategori__primary_loan_purpose_Daily Living & Emergency Buffer,0.012497638676147239,
+DT,MDI,transformasi,angka__total_loan_outstanding_idr,0.010819190075060731,
+DT,MDI,transformasi,angka__age,0.009509661771585352,
+DT,MDI,transformasi,angka__monthly_income_idr,0.007065651056020537,
+DT,MDI,transformasi,kategori__employment_status_Formal Private Employee,0.002296405688432662,
+DT,MDI,transformasi,kategori__employment_status_Gig Worker / Ojol,3.7669764606090993e-17,
+DT,MDI,transformasi,kategori__employment_status_Civil Servant / BUMN,0.0,
+DT,MDI,transformasi,kategori__employment_status_Digital Freelancer / Creator,0.0,
+DT,MDI,transformasi,kategori__employment_status_Entry-Level / Jobseeker,0.0,
+DT,MDI,transformasi,kategori__employment_status_Micro-Entrepreneur / UMKM,0.0,
+DT,MDI,transformasi,kategori__primary_loan_purpose_Micro-Business Working Capital,0.0,
+DT,permutasi,asal,debt_to_income_ratio,0.29095591470760235,0.01287169517005605
+DT,permutasi,asal,primary_loan_purpose,0.2409136265160617,0.012918583647634731
+DT,permutasi,asal,num_active_lending_apps,0.10884098535313277,0.009012247391364326
+DT,permutasi,asal,monthly_income_idr,0.005191752142435257,0.002790779825559767
+DT,permutasi,asal,employment_status,6.846322215621759e-05,0.001717373019560374
+DT,permutasi,asal,total_loan_outstanding_idr,-0.00016915730115639737,0.002363241262104944
+DT,permutasi,asal,age,-0.0006091628886841949,0.0014495561871907317
+LR,permutasi,asal,debt_to_income_ratio,0.3054363373974448,0.01648856225944478
+LR,permutasi,asal,num_active_lending_apps,0.07395598645291161,0.007773453014449627
+LR,permutasi,asal,primary_loan_purpose,0.06756587592683333,0.00850802305016182
+LR,permutasi,asal,employment_status,0.0006947970393186787,0.00041505962054436265
+LR,permutasi,asal,monthly_income_idr,7.598875115530368e-05,0.00027326234857118095
+LR,permutasi,asal,total_loan_outstanding_idr,1.581785138837222e-05,0.0005657752966098085
+LR,permutasi,asal,age,-0.00010388611077846721,0.0002974672210961947
+RF,MDI,asal,debt_to_income_ratio,0.5585205813008141,
+RF,MDI,asal,num_active_lending_apps,0.23898757401516052,
+RF,MDI,asal,primary_loan_purpose,0.172277693674624,
+RF,MDI,asal,total_loan_outstanding_idr,0.02278446644953142,
+RF,MDI,asal,monthly_income_idr,0.004773982377718256,
+RF,MDI,asal,age,0.0021563755179924093,
+RF,MDI,asal,employment_status,0.0004993266641592814,
+RF,MDI,transformasi,angka__debt_to_income_ratio,0.5585205813008141,
+RF,MDI,transformasi,angka__num_active_lending_apps,0.23898757401516052,
+RF,MDI,transformasi,kategori__primary_loan_purpose_Debt Refinancing / Gali Lubang,0.10523604896394113,
+RF,MDI,transformasi,kategori__primary_loan_purpose_Online Gambling / Speculative Trading,0.036939654792530245,
+RF,MDI,transformasi,angka__total_loan_outstanding_idr,0.02278446644953142,
+RF,MDI,transformasi,kategori__primary_loan_purpose_Gadget & Electronics Paylater,0.016766467477150358,
+RF,MDI,transformasi,"kategori__primary_loan_purpose_Lifestyle, Concert & FOMO Travel",0.008352607647166716,
+RF,MDI,transformasi,kategori__primary_loan_purpose_Daily Living & Emergency Buffer,0.004982914793835565,
+RF,MDI,transformasi,angka__monthly_income_idr,0.004773982377718256,
+RF,MDI,transformasi,angka__age,0.0021563755179924093,
+RF,MDI,transformasi,kategori__employment_status_Formal Private Employee,0.0003474923410197492,
+RF,MDI,transformasi,kategori__employment_status_Digital Freelancer / Creator,6.199476834778454e-05,
+RF,MDI,transformasi,kategori__employment_status_Entry-Level / Jobseeker,4.283824203494937e-05,
+RF,MDI,transformasi,kategori__employment_status_Gig Worker / Ojol,3.1655523030619636e-05,
+RF,MDI,transformasi,kategori__employment_status_Micro-Entrepreneur / UMKM,1.5345789726178623e-05,
+RF,MDI,transformasi,kategori__employment_status_Civil Servant / BUMN,0.0,
+RF,MDI,transformasi,kategori__primary_loan_purpose_Micro-Business Working Capital,0.0,
+RF,permutasi,asal,debt_to_income_ratio,0.23175742422850826,0.013776671342621189
+RF,permutasi,asal,primary_loan_purpose,0.12453093737554206,0.012737808943706273
+RF,permutasi,asal,num_active_lending_apps,0.0877393407841041,0.008549019497198255
+RF,permutasi,asal,monthly_income_idr,0.0016054074548707941,0.0009067653890863448
+RF,permutasi,asal,total_loan_outstanding_idr,0.0016020627555457967,0.0018230667887276912
+RF,permutasi,asal,employment_status,0.00011566550524410579,0.0001281574640013922
+RF,permutasi,asal,age,-0.0005064321556227213,0.00043328137103774555
+XGB,gain,asal,primary_loan_purpose,0.44052672386169434,
+XGB,gain,asal,debt_to_income_ratio,0.3703746497631073,
+XGB,gain,asal,num_active_lending_apps,0.15658710896968842,
+XGB,gain,asal,total_loan_outstanding_idr,0.017381571233272552,
+XGB,gain,asal,age,0.005780521780252457,
+XGB,gain,asal,monthly_income_idr,0.005491108167916536,
+XGB,gain,asal,employment_status,0.003858326468616724,
+XGB,gain,transformasi,angka__debt_to_income_ratio,0.3703746497631073,
+XGB,gain,transformasi,kategori__primary_loan_purpose_Debt Refinancing / Gali Lubang,0.2234174609184265,
+XGB,gain,transformasi,angka__num_active_lending_apps,0.15658710896968842,
+XGB,gain,transformasi,kategori__primary_loan_purpose_Online Gambling / Speculative Trading,0.11532885581254959,
+XGB,gain,transformasi,kategori__primary_loan_purpose_Gadget & Electronics Paylater,0.08525995165109634,
+XGB,gain,transformasi,angka__total_loan_outstanding_idr,0.017381571233272552,
+XGB,gain,transformasi,kategori__primary_loan_purpose_Daily Living & Emergency Buffer,0.010025721043348312,
+XGB,gain,transformasi,"kategori__primary_loan_purpose_Lifestyle, Concert & FOMO Travel",0.006494720466434956,
+XGB,gain,transformasi,angka__age,0.005780521780252457,
+XGB,gain,transformasi,angka__monthly_income_idr,0.005491108167916536,
+XGB,gain,transformasi,kategori__employment_status_Micro-Entrepreneur / UMKM,0.0019908410031348467,
+XGB,gain,transformasi,kategori__employment_status_Digital Freelancer / Creator,0.0018674855818971992,
+XGB,gain,transformasi,kategori__employment_status_Civil Servant / BUMN,0.0,
+XGB,gain,transformasi,kategori__employment_status_Entry-Level / Jobseeker,0.0,
+XGB,gain,transformasi,kategori__employment_status_Formal Private Employee,0.0,
+XGB,gain,transformasi,kategori__employment_status_Gig Worker / Ojol,0.0,
+XGB,gain,transformasi,kategori__primary_loan_purpose_Micro-Business Working Capital,0.0,
+XGB,permutasi,asal,debt_to_income_ratio,0.23545682061857476,0.013195668534102438
+XGB,permutasi,asal,num_active_lending_apps,0.10937302589029377,0.011800613189428561
+XGB,permutasi,asal,primary_loan_purpose,0.05181033513234508,0.008631183248244799
+XGB,permutasi,asal,total_loan_outstanding_idr,6.077111509424915e-05,0.0004920789259713219
+XGB,permutasi,asal,monthly_income_idr,-1.6031962953361177e-05,0.00011254258291536782
+XGB,permutasi,asal,employment_status,-3.496806614422532e-05,7.410302532485467e-05
+XGB,permutasi,asal,age,-0.00017427463327558955,0.00012928824834866718

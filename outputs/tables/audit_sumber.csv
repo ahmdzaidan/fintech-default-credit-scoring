@@ -1,0 +1,14 @@
+pemeriksaan,ditandai,diperiksa
+"ID berulang, semua anggota",0,10000
+Baris tidak lengkap,0,10000
+Status berbeda dari kelompok DPD,0,10000
+Label berbeda dari DPD > 90,0,10000
+debt_to_income_ratio tidak dapat diuji,0,10000
+"debt_to_income_ratio |selisih| > 0,005",0,10000
+income_to_umr_ratio tidak dapat diuji,0,10000
+"income_to_umr_ratio |selisih| > 0,005",0,10000
+credit_limit_utilization_ratio tidak dapat diuji,0,10000
+"credit_limit_utilization_ratio |selisih| > 0,005",0,10000
+debt_service_ratio tidak dapat diuji,0,10000
+"debt_service_ratio |selisih| > 0,005",0,10000
+Selisih pendapatan bersih > Rp1,0,10000

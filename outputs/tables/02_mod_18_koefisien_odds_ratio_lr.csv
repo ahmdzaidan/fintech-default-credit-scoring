@@ -1,19 +1,19 @@
-index,fitur,beta,keterangan,OR_kontras,perubahan_asli,OR_perubahan_asli,abs_beta,tanda,exp_beta
-0,intersep,-0.122549,Konstanta log-odds,NaN,NaN,NaN,0.122549,-1.0,0.884663
-1,angka__age,0.044903,Numerik per satu simpangan baku,1.045926,1.0,1.008861,0.044903,1.0,1.045926
-2,angka__monthly_income_idr,-0.039274,Numerik per satu simpangan baku,0.961487,1000000.0,0.989751,0.039274,-1.0,0.961487
-3,angka__num_active_lending_apps,0.924677,Numerik per satu simpangan baku,2.521053,1.0,1.473610,0.924677,1.0,2.521053
-4,angka__total_loan_outstanding_idr,0.078897,Numerik per satu simpangan baku,1.082093,1000000.0,1.009185,0.078897,1.0,1.082093
-5,angka__debt_to_income_ratio,1.946939,Numerik per satu simpangan baku,7.007205,1.0,9.554676,1.946939,1.0,7.007205
-6,kategori__employment_status_Civil Servant / BUMN,-0.055274,Pembanding: Civil Servant / BUMN,1.000000,NaN,NaN,0.055274,-1.0,0.946226
-7,kategori__employment_status_Digital Freelancer...,-0.057696,Pembanding: Civil Servant / BUMN,0.997581,NaN,NaN,0.057696,-1.0,0.943936
-8,kategori__employment_status_Entry-Level / Jobs...,0.183917,Pembanding: Civil Servant / BUMN,1.270221,NaN,NaN,0.183917,1.0,1.201916
-9,kategori__employment_status_Formal Private Emp...,0.000022,Pembanding: Civil Servant / BUMN,1.056853,NaN,NaN,0.000022,1.0,1.000022
-10,kategori__employment_status_Gig Worker / Ojol,-0.180574,Pembanding: Civil Servant / BUMN,0.882233,NaN,NaN,0.180574,-1.0,0.834791
-11,kategori__employment_status_Micro-Entrepreneur...,-0.040040,Pembanding: Civil Servant / BUMN,1.015351,NaN,NaN,0.040040,-1.0,0.960751
-12,kategori__primary_loan_purpose_Daily Living & ...,-0.958088,Pembanding: Daily Living & Emergency Buffer,1.000000,NaN,NaN,0.958088,-1.0,0.383626
-13,kategori__primary_loan_purpose_Debt Refinancin...,0.859528,Pembanding: Daily Living & Emergency Buffer,6.157168,NaN,NaN,0.859528,1.0,2.362047
-14,kategori__primary_loan_purpose_Gadget & Electr...,-1.099538,Pembanding: Daily Living & Emergency Buffer,0.868099,NaN,NaN,1.099538,-1.0,0.333025
-15,"kategori__primary_loan_purpose_Lifestyle, Conc...",-0.916349,Pembanding: Daily Living & Emergency Buffer,1.042623,NaN,NaN,0.916349,-1.0,0.399977
-16,kategori__primary_loan_purpose_Micro-Business ...,-1.110713,Pembanding: Daily Living & Emergency Buffer,0.858452,NaN,NaN,1.110713,-1.0,0.329324
-17,kategori__primary_loan_purpose_Online Gambling...,1.505654,Pembanding: Daily Living & Emergency Buffer,11.748700,NaN,NaN,1.505654,1.0,4.507101
+fitur,beta,keterangan,OR_kontras,perubahan_asli,OR_perubahan_asli,abs_beta,tanda,exp_beta
+intersep,-0.12254867676412916,Konstanta log-odds,,,,0.12254867676412916,-1.0,0.8846628413709311
+angka__age,0.04490305704986537,Numerik per satu simpangan baku,1.0459264597971467,1.0,1.008860981956952,0.04490305704986537,1.0,1.0459264597971467
+angka__monthly_income_idr,-0.0392737559611997,Numerik per satu simpangan baku,0.9614874601911793,1000000.0,0.9897512948048348,0.0392737559611997,-1.0,0.9614874601911793
+angka__num_active_lending_apps,0.9246765504378919,Numerik per satu simpangan baku,2.5210526950778673,1.0,1.4736097777816435,0.9246765504378919,1.0,2.5210526950778673
+angka__total_loan_outstanding_idr,0.07889707040189625,Numerik per satu simpangan baku,1.0820929369468892,1000000.0,1.0091845371054897,0.07889707040189625,1.0,1.0820929369468892
+angka__debt_to_income_ratio,1.9469389350599442,Numerik per satu simpangan baku,7.007205207705341,1.0,9.5546762055322,1.9469389350599442,1.0,7.007205207705341
+kategori__employment_status_Civil Servant / BUMN,-0.055274308886911636,Pembanding: Civil Servant / BUMN,1.0,,,0.055274308886911636,-1.0,0.9462255542721251
+kategori__employment_status_Digital Freelancer / Creator,-0.05769644753137138,Pembanding: Civil Servant / BUMN,0.9975807923664309,,,0.05769644753137138,-1.0,0.9439364381881518
+kategori__employment_status_Entry-Level / Jobseeker,0.18391658964475222,Pembanding: Civil Servant / BUMN,1.2702209967636249,,,0.18391658964475222,1.0,1.201915566710752
+kategori__employment_status_Formal Private Employee,2.152337784816019e-05,Pembanding: Civil Servant / BUMN,1.056853219715393,,,2.152337784816019e-05,1.0,1.0000215236094778
+kategori__employment_status_Gig Worker / Ojol,-0.18057372841626182,Pembanding: Civil Servant / BUMN,0.8822327053322528,,,0.18057372841626182,-1.0,0.8347911306000073
+kategori__employment_status_Micro-Entrepreneur / UMKM,-0.04003960274541645,Pembanding: Civil Servant / BUMN,1.0153513458482368,,,0.04003960274541645,-1.0,0.9607513900061959
+kategori__primary_loan_purpose_Daily Living & Emergency Buffer,-0.9580884253004034,Pembanding: Daily Living & Emergency Buffer,1.0,,,0.9580884253004034,-1.0,0.38362551434243064
+kategori__primary_loan_purpose_Debt Refinancing / Gali Lubang,0.8595284986076934,Pembanding: Daily Living & Emergency Buffer,6.157167952807545,,,0.8595284986076934,1.0,2.3620467227885253
+kategori__primary_loan_purpose_Gadget & Electronics Paylater,-1.099537878763416,Pembanding: Daily Living & Emergency Buffer,0.86809905387687,,,1.099537878763416,-1.0,0.3330249460436917
+"kategori__primary_loan_purpose_Lifestyle, Concert & FOMO Travel",-0.9163489331319209,Pembanding: Daily Living & Emergency Buffer,1.0426228319561972,,,0.9163489331319209,-1.0,0.3999767201743578
+kategori__primary_loan_purpose_Micro-Business Working Capital,-1.110713248292719,Pembanding: Daily Living & Emergency Buffer,0.858451732754402,,,1.110713248292719,-1.0,0.3293239875160583
+kategori__primary_loan_purpose_Online Gambling / Speculative Trading,1.5056541862187949,Pembanding: Daily Living & Emergency Buffer,11.748700180316353,,,1.5056541862187949,1.0,4.507101149528869

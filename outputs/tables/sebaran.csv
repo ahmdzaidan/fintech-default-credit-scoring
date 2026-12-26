@@ -1,0 +1,6 @@
+fitur,min,maks,unik,luar_pagar,persen_kelipatan_100rb
+age,18.0,35.0,18,0,
+monthly_income_idr,1500000.0,28000000.0,1482,429,10.424999999999999
+num_active_lending_apps,1.0,12.0,12,315,
+total_loan_outstanding_idr,510000.0,65000000.0,2414,506,10.2625
+debt_to_income_ratio,0.25,4.94,437,163,
